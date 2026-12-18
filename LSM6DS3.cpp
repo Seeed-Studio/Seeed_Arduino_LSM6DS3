@@ -473,12 +473,15 @@ status_t LSM6DS3::begin() {
                 dataToWrite |= LSM6DS3_ACC_GYRO_ODR_XL_833Hz;
                 break;
             case 1660:
+            case 1666:  //datasheet ODR, as documented in settings
                 dataToWrite |= LSM6DS3_ACC_GYRO_ODR_XL_1660Hz;
                 break;
             case 3330:
+            case 3332:  //datasheet ODR, as documented in settings
                 dataToWrite |= LSM6DS3_ACC_GYRO_ODR_XL_3330Hz;
                 break;
             case 6660:
+            case 6664:  //datasheet ODR, as documented in settings
                 dataToWrite |= LSM6DS3_ACC_GYRO_ODR_XL_6660Hz;
                 break;
             case 13330:
@@ -548,6 +551,7 @@ status_t LSM6DS3::begin() {
                 dataToWrite |= LSM6DS3_ACC_GYRO_ODR_G_833Hz;
                 break;
             case 1660:
+            case 1666:  //datasheet ODR, as documented in settings
                 dataToWrite |= LSM6DS3_ACC_GYRO_ODR_G_1660Hz;
                 break;
         }
